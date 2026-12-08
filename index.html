@@ -1,1 +1,148 @@
-PeduliSampahAldiConsultant index.html
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peduli Sampah - Aldi Consultant</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f7f6f1;color:#26372f;line-height:1.7}
+header{background:#10271f;color:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-weight:bold;font-size:20px;color:#d5b36a}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+nav a:hover{color:#d5b36a}
+.hero{min-height:570px;padding:100px 9%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#0b211beF,#10271f99),url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:700px}
+.hero small{color:#d5b36a;letter-spacing:4px}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.2;margin:20px 0}
+.hero p{font-size:17px;color:#e5e9e5}
+.btn{display:inline-block;background:#d5b36a;color:#17271f;padding:13px 25px;text-decoration:none;font-weight:bold;border-radius:4px;margin-top:25px}
+.btn:hover{background:#f0d18a}
+section{padding:75px 9%}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:#a17c39;letter-spacing:3px}
+.heading h2{font-size:34px;color:#153a2c;margin-top:8px}
+.intro{max-width:850px;margin:auto;text-align:center;color:#637067}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:white;padding:30px;border:1px solid #e7dfcf;border-radius:8px;box-shadow:0 8px 25px #00000009}
+.card .num{font-size:35px;color:#c6a45e;font-weight:bold}
+.card h3{color:#174b37;margin:12px 0}
+.card p{font-size:14px;color:#657168}
+.process{background:#e9eee8}
+.steps{max-width:800px;margin:auto;display:grid;gap:18px}
+.step{background:white;padding:20px 25px;border-left:4px solid #c6a45e}
+.step h3{color:#174b37}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.contact-box{padding:35px;border-radius:8px;background:#10271f;color:white}
+.contact-box h3{color:#d5b36a;font-size:25px;margin-bottom:15px}
+.contact-box p{margin:15px 0}
+.contact-box a:not(.btn){color:#e7c87e;text-decoration:none}
+.note{background:white;padding:35px;border:1px solid #e7dfcf;border-radius:8px}
+.note h3{color:#174b37;margin-bottom:12px}
+footer{background:#091a14;color:#cbd5ce;text-align:center;padding:28px;font-size:13px}
+footer strong{color:#d5b36a}
+@media(max-width:800px){
+header{flex-direction:column;gap:12px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0}
+.cards,.contact{grid-template-columns:1fr}
+.hero{padding:75px 7%}
+section{padding:60px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">♻ PEDULI SAMPAH</div>
+<nav>
+<a href="#beranda">Beranda</a>
+<a href="#tentang">Tentang</a>
+<a href="#layanan">Layanan</a>
+<a href="#kontak">Kontak</a>
+</nav>
+</header>
+
+<section class="hero" id="beranda">
+<div class="hero-content">
+<small>ALDI CONSULTANT</small>
+<h1>Lingkungan Bersih, Masa Depan Lebih Baik.</h1>
+<p>Konsultasikan pengelolaan sampah organik, anorganik, dan medis untuk menciptakan lingkungan yang lebih bersih, sehat, dan bertanggung jawab.</p>
+<a class="btn" href="https://wa.me/628881375981?text=Halo%20Aldi%20Consultant%2C%20saya%20ingin%20konsultasi%20sampah.">Konsultasi Sekarang →</a>
+</div>
+</section>
+
+<section id="tentang">
+<div class="heading">
+<small>TENTANG KAMI</small>
+<h2>Peduli Lingkungan Dimulai dari Kita</h2>
+</div>
+<p class="intro">Peduli Sampah Aldi Consultant merupakan layanan konsultasi yang memberikan informasi dan pendampingan mengenai pemilahan serta pengelolaan sampah organik, anorganik, dan medis. Kami mengajak masyarakat untuk meningkatkan kepedulian terhadap lingkungan melalui pengelolaan sampah yang tepat.</p>
+</section>
+
+<section id="layanan">
+<div class="heading">
+<small>LAYANAN KONSULTASI</small>
+<h2>Kenali Jenis Sampah</h2>
+</div>
+<div class="cards">
+<div class="card">
+<div class="num">01</div>
+<h3>Sampah Organik</h3>
+<p>Konsultasi pengelolaan sampah yang mudah terurai seperti sisa makanan, daun, sayuran, dan buah-buahan. Pelajari pemanfaatannya menjadi kompos.</p>
+</div>
+<div class="card">
+<div class="num">02</div>
+<h3>Sampah Anorganik</h3>
+<p>Informasi pemilahan dan pengelolaan sampah plastik, kaca, logam, dan kertas agar dapat digunakan kembali atau didaur ulang.</p>
+</div>
+<div class="card">
+<div class="num">03</div>
+<h3>Sampah Medis</h3>
+<p>Informasi mengenai pemisahan dan penanganan limbah medis, benda tajam, serta limbah terkontaminasi sesuai prosedur keselamatan.</p>
+</div>
+</div>
+</section>
+
+<section class="process">
+<div class="heading">
+<small>ALUR KONSULTASI</small>
+<h2>Mudah dan Praktis</h2>
+</div>
+<div class="steps">
+<div class="step"><h3>01. Hubungi Kami</h3><p>Hubungi layanan melalui WhatsApp atau email.</p></div>
+<div class="step"><h3>02. Sampaikan Permasalahan</h3><p>Jelaskan jenis sampah dan permasalahan yang ingin dikonsultasikan.</p></div>
+<div class="step"><h3>03. Dapatkan Informasi</h3><p>Dapatkan informasi dan arahan pengelolaan sampah sesuai kebutuhan.</p></div>
+</div>
+</section>
+
+<section id="kontak">
+<div class="heading">
+<small>HUBUNGI KAMI</small>
+<h2>Mari Konsultasikan Kebutuhan Anda</h2>
+</div>
+<div class="contact">
+<div class="contact-box">
+<h3>Aldi Consultant</h3>
+<p>WhatsApp:<br><a href="https://wa.me/628881375981">08881375981</a></p>
+<p>Email:<br><a href="mailto:aldiyansya@gmail.com">aldiyansya@gmail.com</a></p>
+<p>Lokasi Layanan:<br>JL. LONTAR BARU NO 29</p>
+<a class="btn" href="https://wa.me/628881375981?text=Halo%2C%20saya%20ingin%20konsultasi.">Chat WhatsApp</a>
+</div>
+<div class="note">
+<h3>Komitmen Kami</h3>
+<p>Kami percaya bahwa pengelolaan sampah yang baik dimulai dari pengetahuan dan kebiasaan memilah sampah. Mari bersama meningkatkan kepedulian terhadap lingkungan.</p>
+<p style="margin-top:20px;color:#a17c39;font-weight:bold">“Sampah Terpilah, Lingkungan Terjaga.”</p>
+</div>
+</div>
+</section>
+
+<footer>
+<strong>PEDULI SAMPAH ALDI CONSULTANT</strong>
+<p>© 2026 | Konsultasi Pengelolaan Sampah</p>
+<p>Organik • Anorganik • Medis</p>
+</footer>
+
+</body>
+</html>
